@@ -1,1 +1,7 @@
-Welcome to the pattframe wiki!
+# Willkommen zum Spaceinvaders Repository
+
+## Architektur
+
+javafx - gameengine
+
+
