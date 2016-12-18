@@ -10,7 +10,7 @@
 
 **um aenderungen zu committen und sie in das remote zu publizieren sind 3 schritte notwendig:**
 
-1.zunaechst die files auf die buehne holen mit:
+1. zunaechst die files auf die buehne holen mit:
 
 `git add <filename/filepath>`
 
