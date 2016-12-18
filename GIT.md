@@ -38,16 +38,16 @@ ein shorthand:
 ### weitere wichtige sachen:
 
 **was ist ein remote ?**
+
 das standard remote bei uns ist **origin** ... und entspricht dem remote github.
 
-man kann aber beliebig viele remotes hinzufuegen. zum beispiel das eines servers - wird meistens production genannt - oder einer staging zur evaluation.
-warum ?
+man kann aber beliebig viele remotes hinzufuegen. zum beispiel das eines servers - wird meistens production genannt - oder einer staging zur evaluation. aber warum ?
 
 so kann ich aenderungen direkt auf einen server schieben ... und somit deployen ueber git.
 
-`git remote -v`
-
 listet alle remotes auf:
+
+`git remote -v`
 
 ```bash
 | matthias@homesys-231215 ~/Code/spaceinvaders_web (master)$ 
@@ -61,6 +61,8 @@ production	ssh://root@mhertel.de:1985/var/repo/spaceinvaders.git (push)
 da das remote production eingerichtet wurde kann man direkt in das remote pushen:
 
 `git push production master`
+
+so kann ich die website von der CLI bearbeiten ... 
 
 
 **was ist eine branch ?**
