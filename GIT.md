@@ -10,7 +10,7 @@
 
 **um aenderungen zu committen und sie in das remote zu publizieren sind 3 schritte notwendig:**
 
-1. zunaechst die files auf die buehne holen mit:
+1.zunaechst die files auf die buehne holen mit:
 
 `git add <filename/filepath>`
 
@@ -20,7 +20,7 @@ e.g.
 
 es koennen mehrere paths und files angegeben werden ... es muss also nicht jedes file einzeln angesprochen werden.
 
-2. danach committe ich die aenderungen:
+2.danach committe ich die aenderungen:
 
 `git commit -m 'short description what i done'`
 
@@ -29,14 +29,15 @@ ein shorthand:
 `git commit -am 'durch das -am kann ich mir das add sparen er nimmt einfach alle modified files auf die buehne und commit diese'`
 
 
-3. den lokalen commit in das remote pushen:
+3.den lokalen commit in das remote pushen:
+
 `git push remotename branchname`
 
 
 
-**weitere wichtige sachen:**
+### weitere wichtige sachen:
 
-was ist ein remote ?
+**was ist ein remote ?**
 das standard remote bei uns ist **origin** ... und entspricht dem remote github.
 
 man kann aber beliebig viele remotes hinzufuegen. zum beispiel das eines servers - wird meistens production genannt - oder einer staging zur evaluation.
@@ -62,7 +63,7 @@ da das remote production eingerichtet wurde kann man direkt in das remote pushen
 `git push production master`
 
 
-was ist eine branch ?
+**was ist eine branch ?**
 
 eine branch ist ein entwicklungszweig. sie ist eine komplette zweite version und zweigt beim erstellen einer branch von dessem head ab.
 
